@@ -20,7 +20,7 @@ export const ProjectsSection = () => {
       <h3 className="project-title">Projetos</h3>
       <div className="project-section">
         <ProjectItem
-          projecTitle="react rubkut"
+          projecTitle="Plataforma de Portabilidade de Convênios com Desconto em Folha"
           projectType="🌐 Web FullStack Project"
           projectDescription="Plataforma full-stack para autorizar e acompanhar a portabilidade de parcelas de convênios com desconto em folha. Desenvolvida com React e TypeScript no frontend, API Spring Boot e PostgreSQL, integra-se a um simulador da Central de Convênios para consultar parcelas, iniciar solicitações e acompanhar seus resultados."
           projectImage={PortabilidadeImage}
